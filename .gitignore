@@ -1,0 +1,10 @@
+dist/
+work/
+*.dpapi
+*.psd
+*.psb
+*.log
+*.env*
+*Key*.txt
+*.pem
+*.pfx

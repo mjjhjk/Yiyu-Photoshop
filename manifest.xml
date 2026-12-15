@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ExtensionManifest Version="7.0" ExtensionBundleId="cn.psml.studio" ExtensionBundleVersion="3.0.2" ExtensionBundleName="译语">
+<ExtensionList><Extension Id="cn.psml.studio.panel" Version="3.0.2"/></ExtensionList>
+<ExecutionEnvironment>
+<HostList><Host Name="PHXS" Version="[20.0,99.9]"/><Host Name="PHSP" Version="[20.0,99.9]"/></HostList>
+<LocaleList><Locale Code="All"/></LocaleList>
+<RequiredRuntimeList><RequiredRuntime Name="CSXS" Version="9.0"/></RequiredRuntimeList>
+</ExecutionEnvironment>
+<DispatchInfoList><Extension Id="cn.psml.studio.panel"><DispatchInfo>
+<Resources><MainPath>./index.html</MainPath><ScriptPath>./host.jsx</ScriptPath><CEFCommandLine><Parameter>--enable-nodejs</Parameter><Parameter>--mixed-context</Parameter></CEFCommandLine></Resources>
+<Lifecycle><AutoVisible>true</AutoVisible></Lifecycle>
+<UI><Type>Panel</Type><Menu>译语</Menu><Geometry><Size><Width>320</Width><Height>556</Height></Size><MinSize><Width>246</Width><Height>360</Height></MinSize></Geometry>
+<Icons>
+<Icon Type="Normal">./icons/light.png</Icon>
+<Icon Type="RollOver">./icons/light.png</Icon>
+<Icon Type="DarkNormal">./icons/dark.png</Icon>
+<Icon Type="DarkRollOver">./icons/dark.png</Icon>
+</Icons></UI>
+</DispatchInfo></Extension></DispatchInfoList></ExtensionManifest>
+
